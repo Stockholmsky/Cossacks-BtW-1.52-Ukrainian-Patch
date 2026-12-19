@@ -73,3 +73,5 @@ Cossacks: Back to War та інші ігри серії Cossacks, її назв�
 
 
 #Fan localization #Community project #Cossacks Back to War 
+
+Co-authored-by: kriptapro2022-arch <kripta.pro2022@gmail.com>
